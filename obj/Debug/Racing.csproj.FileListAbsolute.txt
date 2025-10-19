@@ -1,0 +1,474 @@
+C:\Users\ok\Desktop\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\ok\Desktop\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\ok\Desktop\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.Main.resources
+C:\Users\ok\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\ok\Desktop\‏‎Software Engineering‎‏\Project Team (G10)\Team10\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\ok\Downloads\Team10 (2)\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\Team 10.3\Team 10.3\Team10\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\c#_lap\project\T 10\t10\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\00000000000000000000\t10\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\00000000000000000000\t10\t10\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\Project Team (G10)\Racing\obj\Debug\Racing.pdb
+C:\Users\emadb\Downloads\Racing\bin\Debug\Racing.exe.config
+C:\Users\emadb\Downloads\Racing\bin\Debug\Racing.exe
+C:\Users\emadb\Downloads\Racing\bin\Debug\Racing.pdb
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.History.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.exe
+C:\Users\emadb\Downloads\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\Racing\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\Racing\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\Racing\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\Racing\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\.0.0.0.0.0\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Asio.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Core.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Midi.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.WinForms.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.WinMM.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Asio.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Core.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Midi.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.WinForms.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\NAudio.WinMM.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\Users\NTC\Desktop\7777777777\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Users\NTC\Desktop\7777777777\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Asio.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Core.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Midi.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.WinForms.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.WinMM.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Asio.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Core.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Midi.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.WinForms.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\NAudio.WinMM.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\Users\NTC\Desktop\0\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\0\Racing\obj\Debug\Racing.pdb
+C:\c#_lap\project\t10_p\Racing\bin\Debug\Racing.exe.config
+C:\c#_lap\project\t10_p\Racing\bin\Debug\Racing.exe
+C:\c#_lap\project\t10_p\Racing\bin\Debug\Racing.pdb
+C:\c#_lap\project\t10_p\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Asio.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Core.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Midi.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.WinForms.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.WinMM.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\c#_lap\project\t10_p\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Asio.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Core.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Midi.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.WinForms.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\NAudio.WinMM.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\c#_lap\project\t10_p\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Interop.WMPLib.dll
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.GamePlay.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.History.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.MainForm.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.newGame.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.Profile.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.Statistics.resources
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.exe
+C:\c#_lap\project\t10_p\Racing\obj\Debug\Racing.pdb
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\Racing.exe.config
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\Racing.exe
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\Racing.pdb
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Asio.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Core.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Midi.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.WinForms.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.WinMM.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Asio.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Core.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Midi.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.WinForms.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\NAudio.WinMM.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\Test_Code\T10P\T10P\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.History.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.MainForm.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.newGame.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.Profile.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.Statistics.resources
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.exe
+C:\Test_Code\T10P\T10P\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\Racing.exe.config
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\Racing.exe
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\Racing.pdb
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Asio.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Core.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Midi.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.WinForms.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.WinMM.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Asio.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Core.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Midi.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.WinForms.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\NAudio.WinMM.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.History.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\Desktop\9599\T10\T10P\Racing\obj\Debug\Racing.pdb
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\Racing.exe.config
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\Racing.exe
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\Racing.pdb
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Asio.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Core.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Midi.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.WinForms.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.WinMM.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Asio.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Core.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Midi.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.WinForms.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\NAudio.WinMM.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.History.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.exe
+C:\Users\INJAZ Center\Desktop\T10\T10P\Racing\obj\Debug\Racing.pdb
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\Racing.exe.config
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\Racing.exe
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\Racing.pdb
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Asio.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Core.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Midi.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Wasapi.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.WinForms.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.WinMM.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\System.Security.AccessControl.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Asio.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Core.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Midi.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.Wasapi.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.WinForms.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\NAudio.WinMM.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\System.Security.AccessControl.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.csproj.SuggestedBindingRedirects.cache
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.GamePlay.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.History.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.MainForm.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.newGame.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.Profile.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.Properties.Resources.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.Resources.Form1.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.Statistics.resources
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.csproj.GenerateResource.cache
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.csproj.CoreCompileInputs.cache
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.csproj.CopyComplete
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.exe
+C:\Users\emadb\Downloads\T10\T10P\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\MyProjects\T10 (4)\Racing\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\MyProjects\T10 (4)\Racing\obj\Debug\Interop.WMPLib.dll
+C:\Users\NTC\MyProjects\T10 (4)\Racing\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\NTC\MyProjects\T10 (4)\Racing\obj\Debug\Racing.exe
+C:\Users\NTC\MyProjects\T10 (4)\Racing\obj\Debug\Racing.pdb
+C:\Users\NTC\OneDrive - just.edu.jo\Desktop\WindowsFormsGame-main\WindowsFormsGame-main\obj\Debug\Racing.csproj.AssemblyReference.cache
+C:\Users\NTC\OneDrive - just.edu.jo\Desktop\WindowsFormsGame-main\WindowsFormsGame-main\obj\Debug\Interop.WMPLib.dll
+C:\Users\NTC\OneDrive - just.edu.jo\Desktop\WindowsFormsGame-main\WindowsFormsGame-main\obj\Debug\Racing.csproj.ResolveComReference.cache
+C:\Users\NTC\OneDrive - just.edu.jo\Desktop\WindowsFormsGame-main\WindowsFormsGame-main\obj\Debug\Racing.exe
+C:\Users\NTC\OneDrive - just.edu.jo\Desktop\WindowsFormsGame-main\WindowsFormsGame-main\obj\Debug\Racing.pdb

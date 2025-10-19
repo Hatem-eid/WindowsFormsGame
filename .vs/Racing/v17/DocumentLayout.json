@@ -1,0 +1,302 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|c:\\users\\ntc\\onedrive - just.edu.jo\\desktop\\windowsformsgame-main\\windowsformsgame-main\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:newgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\resources\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:resources\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\resources\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:resources\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:newgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newgame.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:newgame.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\playerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:playerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\history1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:history1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F1B63E-1764-481E-ABD8-42A8366F69C6}|Racing.csproj|solutionrelative:profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GamePlay.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\GamePlay.cs",
+              "RelativeDocumentMoniker": "GamePlay.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\GamePlay.cs",
+              "RelativeToolTip": "GamePlay.cs",
+              "ViewState": "AgIAAIgJAAAAAAAAAAAAAJEJAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:22.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "newGame.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newGame.cs",
+              "RelativeDocumentMoniker": "newGame.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newGame.cs",
+              "RelativeToolTip": "newGame.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:22.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GamePlay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\GamePlay.cs",
+              "RelativeDocumentMoniker": "GamePlay.cs",
+              "ToolTip": "C:\\Users\\NTC\\MyProjects\\T10 (4)\\Racing\\GamePlay.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\MyProjects\\T10 (4)\\Racing\\GamePlay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwB0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "History.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\History.cs",
+              "RelativeDocumentMoniker": "History.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\History.cs",
+              "RelativeToolTip": "History.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAWwBQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-18T22:05:23.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Statistics.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Statistics.cs",
+              "RelativeDocumentMoniker": "Statistics.cs",
+              "ToolTip": "C:\\Users\\emadb\\Downloads\\T10\\T10P\\Racing\\Statistics.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\emadb\\Downloads\\T10\\T10P\\Racing\\Statistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-18T22:05:23.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Statistics.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Statistics.cs",
+              "RelativeDocumentMoniker": "Statistics.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Statistics.cs",
+              "RelativeToolTip": "Statistics.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAIA3wCYAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-18T22:05:23.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Resources\\Form1.cs",
+              "RelativeDocumentMoniker": "Resources\\Form1.cs",
+              "ToolTip": "C:\\Users\\NTC\\MyProjects\\T10 (4)\\Racing\\Resources\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\MyProjects\\T10 (4)\\Racing\\Resources\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Resources\\Form1.cs",
+              "RelativeDocumentMoniker": "Resources\\Form1.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Resources\\Form1.cs",
+              "RelativeToolTip": "Resources\\Form1.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "newGame.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newGame.cs",
+              "RelativeDocumentMoniker": "newGame.cs",
+              "ToolTip": "C:\\Users\\NTC\\MyProjects\\T10 (4)\\Racing\\newGame.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\MyProjects\\T10 (4)\\Racing\\newGame.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "History.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\History.cs",
+              "RelativeDocumentMoniker": "History.cs",
+              "ToolTip": "C:\\Users\\emadb\\Downloads\\T10\\T10P\\Racing\\History.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\emadb\\Downloads\\T10\\T10P\\Racing\\History.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-18T22:05:23.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayerInfo.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\PlayerInfo.cs",
+              "RelativeDocumentMoniker": "PlayerInfo.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\PlayerInfo.cs",
+              "RelativeToolTip": "PlayerInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\NTC\\MyProjects\\T10 (4)\\Racing\\MainForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\MyProjects\\T10 (4)\\Racing\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Profile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Profile.cs",
+              "RelativeDocumentMoniker": "Profile.cs",
+              "ToolTip": "C:\\Users\\emadb\\Downloads\\T10\\T10P\\Racing\\Profile.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\emadb\\Downloads\\T10\\T10P\\Racing\\Profile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-18T22:05:23.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "History1.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\History1.cs",
+              "RelativeDocumentMoniker": "History1.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\History1.cs",
+              "RelativeToolTip": "History1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA8AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Profile.cs",
+              "RelativeDocumentMoniker": "Profile.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\Profile.cs",
+              "RelativeToolTip": "Profile.cs",
+              "ViewState": "AQIAALAAAAAAAAAAAAAAAEMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-18T22:05:23.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "newGame.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newGame.Designer.cs",
+              "RelativeDocumentMoniker": "newGame.Designer.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\newGame.Designer.cs",
+              "RelativeToolTip": "newGame.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\NTC\\OneDrive - just.edu.jo\\Desktop\\WindowsFormsGame-main\\WindowsFormsGame-main\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:05:23.656Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
